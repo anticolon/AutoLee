@@ -208,7 +208,7 @@ The Arduino IDE compiles everything as a single translation unit. Include order 
 | 16b | XT60 Connector, female | Goes on the end of the PSU lead and plugs into the male connector (16). **Buy together with 16** | [Amazon.com](https://www.amazon.com/ELFCULB-Terminal-Connector-Battery-Portable/dp/B0C9D7YY2T?tag=kldesign00-20) |
 | 17 | Step-down 36 V → 24 V | Adjustable buck converter — **must be set to 24 V before connecting loads** | [Amazon.se](https://www.amazon.se/dp/B0DK6M63YL?tag=kldesign-21) · [Amazon.com](https://www.amazon.com/dp/B0D7ZWVSFW?tag=kldesign00-20) |
 | 18 | Step-down 24 V → 5 V | Pololu #5267 | [Electrokit](https://www.electrokit.com/en/switchregulator-step-down-5-72v-in-/-5v-ut) · [DigiKey](https://www.digikey.com/en/products/detail/pololu/5267/28723067) |
-| 19 | Mains-rated wire | C14 inlet → PSU L/N/⏚ inside the casing. Flexible single-core, 0.75–1.0 mm² (18 AWG), rated ≥300 V (EU: H05V-K / H07V-K; US: UL1015 600 V). Brown (L), blue (N), green/yellow (⏚) | [Amazon.se]([AMAZON_SE_MAINS_WIRE]) · [Amazon.com]([AMAZON_COM_MAINS_WIRE]) |
+| 19 | Mains-rated wire | C14 inlet → PSU L/N/⏚ inside the casing. Flexible stranded, 0.75–1.0 mm² (18 AWG), rated ≥300 V. Either three single-core wires (EU: H05V-K / H07V-K) in brown (L), blue (N) and green/yellow (⏚), or 3-core jacketed cable (Amazon.com link, 18 AWG, 600 V): **red (L), black (N), yellow (⏚)** | [Amazon.se]([AMAZON_SE_MAINS_WIRE]) · [Amazon.com](https://www.amazon.com/CONEPY-Conductor-Electrical-Waterproof-Automotive/dp/B0DZXPWMLF?tag=kldesign00-20) |
 
 > **C13 vs C14:** the panel-mount socket on the PSU casing is an **IEC C14 inlet**. The power cable that plugs into it has a **C13** plug (a standard "computer/kettle" style cable).
 >
